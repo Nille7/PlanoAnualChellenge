@@ -1,16 +1,24 @@
-body {
-    /* faz o body que é o corpo todo e serve pra pagina atras/ codigo todo */
-    background-color: hsl(225, 100%, 94%)
-}
 
+body { 
+    /* faz o body que é o corpo todo e serve pra pagina atras/ codigo todo */
+    font-family: "Red Hat Display", sans-serif; /*Font personalizada que foi baixada do head do html*/
+    background-image: url('./images/pattern-background-desktop.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: hsl(225, 100%, 94%);
+}
+.espaco{
+    height: 6vw;
+}
+.centralizar{
+    display: flex;
+    justify-content: center;
+}
 .imagem {
     width: 500px;
     border-radius: 16px 16px 0 0;
-    margin: 30px;
-
 
 }
-
 .card {
     /* o card/div */
     background-color: hsl(0, 0%, 100%);
@@ -21,24 +29,24 @@ body {
     border-radius: 16px;
     
 }
-
-
 .titulo{
-margin: 10px;
-width: 200px;
+margin: 40px;
+width: 300px;
 display: flex;
 justify-content: center;
 text-align: center;
-
-
+color: hsl(223, 47%, 23%);
+font-weight: 900;
 }
 
 .descricao{
     display: flex;
     justify-content: center;
     text-align: center;
-    width: 250px;
-    
+    width: 300px;
+    font-weight: 700;
+    color: hsl(224, 23%, 55%);
+    margin: 0px;
 }
 
 
@@ -47,11 +55,23 @@ text-align: center;
     margin: 20px;
 }
 
-.informacao h3, p {
+.informacao h3 {
     margin: 10px;
     align-items: center;
     justify-content: center;
+    font-weight: 900;
+    
 }
+
+.informacao p {
+    margin: 10px;
+    align-items: center;
+    justify-content: center;
+    color: hsl(224, 23%, 55%);
+    font-weight: bolder;
+    
+}
+
 
 .linkChange {
     background-color:hsl(225, 100%, 98%);
@@ -65,6 +85,8 @@ text-align: center;
     padding: 12px;
     border-radius: 10px;
     margin: 30px;
+    color: hsl(223, 47%, 23%);
+    
 }
 
 
@@ -72,6 +94,18 @@ text-align: center;
     display: flex;
     justify-content: Space-around;
     flex-grow: 8;
+    color: hsl(245, 75%, 52%);
+    font-weight: bolder;
+
+}
+
+.change a:link {
+    color: hsl(245, 75%, 52%);
+    font-weight: bolder;
+}
+.change a:visited {
+    color: hsl(245, 75%, 52%);
+    font-weight: bolder;
 
 }
 
@@ -84,15 +118,20 @@ text-align: center;
     border: none;
     margin: 0px;
     box-shadow: 0 4px 8px 0 #6a39dd33, 0 6px 20px 0 rgba(208, 64, 252, 0.19);
+    font-weight: 900;
 }
-
+/*Quando o mouse passar por cima ele entra no :houver, e o cursor define o tipo do mouse*/
+.buttomPay:hover{
+    cursor: pointer;
+}
 .buttomCancel {
     background-color: hsl(0, 0%, 100%);
-    color: hsl(223, 47%, 23%);
+    color: hsl(224, 23%, 55%);
     width: 340px;
     height: 50px;
     border-radius: 10px;
     border: none;
     margin: 20px;
-    
+    cursor: pointer;
+    font-weight: 900;
 }
